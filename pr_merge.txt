@@ -1,0 +1,10 @@
+PR → Code Review → Merge → Deploy
+
+1. Created a feature branch named feature/janavarshini-setup.
+2. Added the required folder structure and placeholder files.
+3. Committed the changes using a conventional commit message.
+4. Pushed the feature branch to GitHub.
+5. Created a Pull Request from feature/janavarshini-setup to main.
+6. Reviewed the changes and ensured everything was correct.
+7. Merged the Pull Request into the main branch.
+8. Verified that the latest changes were available in the main branch.
